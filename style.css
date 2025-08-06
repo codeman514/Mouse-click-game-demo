@@ -1,0 +1,48 @@
+#timerText {
+    position: absolute;
+    top: 0;
+    left: 0;
+    font-size: 36px;
+}
+#scoreText {
+    position: absolute;
+    top: 10vh;
+    left: 0;
+    font-size: 36px;
+}
+#startButton {
+    position: absolute;
+    background-color: rgb(40, 236, 83);
+    width: 400px;
+    height: 200px;
+    top: 50%;
+    left: 50%;
+    transform: translateX(-50%) translateY(-60%);
+    font-size: 30px;
+    cursor: pointer;
+    white-space:pre-line;
+}
+#startButton:active {
+    background-color: rgb(255, 255, 0);
+}
+#resetButton {
+    position: absolute;
+    display: none;
+    background-color: rgb(40, 236, 83);
+    width: 150px;
+    height: 75px;
+    top: 50vh;
+    left: 0;
+    font-size: 30px;
+    cursor: pointer;
+}
+#resetButton:active {
+    background-color: rgb(255, 255, 0);
+}
+#targetImg {
+  position: absolute;
+  width: 70px;
+  height: 100px;
+  display: none;
+  cursor: pointer;
+}
